@@ -1,1 +1,1 @@
-# IT-EDU-SPS
+# Telegram-Бот
